@@ -13,7 +13,7 @@ public:
                 return -1;
             }
 
-            sum += 1LL * skill[left] * skill[right];
+            sum +=skill[left] * skill[right];
 
             left++;
             right--;
